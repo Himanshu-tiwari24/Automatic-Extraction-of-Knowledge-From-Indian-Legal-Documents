@@ -1,0 +1,4 @@
+*.csv
+dataset/
+verdict_model/
+__pycache__/
